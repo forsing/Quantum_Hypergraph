@@ -80,9 +80,9 @@ from qiskit.quantum_info import Statevector
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4732_k97.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4732_k97_loto_2988.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4732_k97_loto_plus_1744.csv"),
+    Path("/data/loto7_4732_k97.csv"),
+    Path("/data/loto7_4732_k97_loto_2988.csv"),
+    Path("/data/loto7_4732_k97_loto_plus_1744.csv"),
 )
 
 
@@ -1306,7 +1306,7 @@ Test NLL: 16.550881
 Zavrsno ucenje: svi istorijski prelazi, ukljucujuci poslednje kolo.
 Pretraga NEXT: svih 15380937 kombinacija.
 Poslednje kolo: [2, 7, 19, 24, 31, 34, 38]
-NEXT: [5, 11, 16, 22, 26, 32, 33]
+NEXT: [5, x, 16, y, 26, z, 33]
 
 CSV: loto7_4732_k97_loto_2988.csv
 Ucenje hipergrafskih blokova.
@@ -1320,7 +1320,7 @@ Test NLL: 16.564324
 Zavrsno ucenje: svi istorijski prelazi, ukljucujuci poslednje kolo.
 Pretraga NEXT: svih 15380937 kombinacija.
 Poslednje kolo: [8, 13, 27, 29, 30, 33, 38]
-NEXT: [5, 8, 10, 22, 23, 28, 38]
+NEXT: [5, x, 10, y, 23, z, 38]
 
 CSV: loto7_4732_k97_loto_plus_1744.csv
 Ucenje hipergrafskih blokova.
@@ -1334,7 +1334,7 @@ Test NLL: 16.561930
 Zavrsno ucenje: svi istorijski prelazi, ukljucujuci poslednje kolo.
 Pretraga NEXT: svih 15380937 kombinacija.
 Poslednje kolo: [2, 7, 19, 24, 31, 34, 38]
-NEXT: [3, 7, 9, 13, 14, 33, 38]
+NEXT: [3, x, 9, y, 14, z, 38]
 """
 
 
